@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог комплектующих для ПК">
+  <title>Каталог — VlssssssPc</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><svg width="34" height="34" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Логотип VlssssssPc">
+<rect x="2" y="2" width="44" height="44" rx="12" fill="url(#g)"/>
+<path d="M26 8 L14 27 h8 L20 40 L34 20 h-9 L26 8 Z" fill="#0b0f16"/>
+<defs><linearGradient id="g" x1="2" y1="2" x2="46" y2="46"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+</svg><span>VlssssssPc</span></a>
+      <nav class="main-nav" aria-label="Основная навигация"><ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html" aria-current="page">Каталог</a></li><li><a href="configurator.html">Конфигуратор</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+    </div>
+  </header>
+  <main class="container">
+
+    <section>
+      <h1>Каталог комплектующих</h1>
+      <p class="muted">Полный каталог магазина. Фильтры, сортировка и кнопки «В сборку» работают без перезагрузки страницы.</p>
+      <form class="toolbar" id="catalog-filter" action="#" aria-label="Фильтр каталога">
+        <div class="field">
+          <label for="f-category">Категория</label>
+          <select id="f-category" name="category">
+            <option value="">Все категории</option><option value="cpu">Процессор</option><option value="motherboard">Материнская плата</option><option value="ram">Оперативная память</option><option value="gpu">Видеокарта</option><option value="ssd">Накопитель</option><option value="psu">Блок питания</option><option value="case">Корпус</option><option value="cooler">Кулер</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-brand">Бренд</label>
+          <select id="f-brand" name="brand">
+            <option value="">Все бренды</option><option value="1stPlayer">1stPlayer</option><option value="ADATA">ADATA</option><option value="AMD">AMD</option><option value="ASRock">ASRock</option><option value="ASUS">ASUS</option><option value="AeroCool">AeroCool</option><option value="Arctic">Arctic</option><option value="Chieftec">Chieftec</option><option value="Cooler Master">Cooler Master</option><option value="Corsair">Corsair</option><option value="Crucial">Crucial</option><option value="DeepCool">DeepCool</option><option value="Fractal">Fractal</option><option value="G.Skill">G.Skill</option><option value="Gigabyte">Gigabyte</option><option value="ID-Cooling">ID-Cooling</option><option value="Intel">Intel</option><option value="Kingston">Kingston</option><option value="Lian Li">Lian Li</option><option value="MSI">MSI</option><option value="Montech">Montech</option><option value="NVIDIA">NVIDIA</option><option value="NZXT">NZXT</option><option value="Noctua">Noctua</option><option value="Patriot">Patriot</option><option value="Samsung">Samsung</option><option value="SeaSonic">SeaSonic</option><option value="Seagate">Seagate</option><option value="TeamGroup">TeamGroup</option><option value="Thermalright">Thermalright</option><option value="Thermaltake">Thermaltake</option><option value="Western Digital">Western Digital</option><option value="Zalman">Zalman</option><option value="be quiet!">be quiet!</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-maxprice">Максимальная цена, ₽</label>
+          <input id="f-maxprice" name="maxprice" type="number" min="0" step="500" placeholder="любая">
+        </div>
+        <div class="field">
+          <label for="f-sort">Сортировка</label>
+          <select id="f-sort" name="sort">
+            <option value="popular">Сначала популярные</option>
+            <option value="price-asc">Сначала дешёвые</option>
+            <option value="price-desc">Сначала дорогие</option>
+            <option value="name">По названию</option>
+          </select>
+        </div>
+        <button class="btn btn-secondary" type="submit">Применить</button>
+      </form>
+      <div class="grid-cards" id="catalog-grid">
+        <article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 5 7600 — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-1.html">AMD Ryzen 5 7600</a></h3>
+  <p class="short">6 ядер / 12 потоков, до 5.1 ГГц, сокет AM5</p>
+  <div class="row"><span class="price">17 500 ₽</span><button class="btn btn-small" data-add-to-build="1">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 7 7800X3D — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-2.html">AMD Ryzen 7 7800X3D</a></h3>
+  <p class="short">8 ядер, 3D V-Cache 96 МБ — топ для игр</p>
+  <div class="row"><span class="price">38 900 ₽</span><button class="btn btn-small" data-add-to-build="2">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="Intel Core i5-13400F — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-3.html">Intel Core i5-13400F</a></h3>
+  <p class="short">10 ядер (6P+4E), LGA1700, без встроенной графики</p>
+  <div class="row"><span class="price">15 600 ₽</span><button class="btn btn-small" data-add-to-build="3">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="MSI PRO B650M-A WiFi — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-4.html">MSI PRO B650M-A WiFi</a></h3>
+  <p class="short">Socket AM5, DDR5, Wi-Fi 6E, mATX</p>
+  <div class="row"><span class="price">12 400 ₽</span><button class="btn btn-small" data-add-to-build="4">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="ASUS TUF Gaming B760-PLUS — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-5.html">ASUS TUF Gaming B760-PLUS</a></h3>
+  <p class="short">LGA1700, DDR5, 2.5 Гбит Ethernet, ATX</p>
+  <div class="row"><span class="price">14 300 ₽</span><button class="btn btn-small" data-add-to-build="5">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Kingston Fury Beast DDR5 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-6.html">Kingston Fury Beast DDR5 32 ГБ</a></h3>
+  <p class="short">2×16 ГБ, 6000 МТ/с, CL36, EXPO/XMP</p>
+  <div class="row"><span class="price">9 400 ₽</span><button class="btn btn-small" data-add-to-build="6">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="ADATA XPG Spectrix D35 16 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-7.html">ADATA XPG Spectrix D35 16 ГБ</a></h3>
+  <p class="short">2×8 ГБ, DDR4-3600, низкопрофильные модули</p>
+  <div class="row"><span class="price">3 900 ₽</span><button class="btn btn-small" data-add-to-build="7">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Palit GeForce RTX 4060 Dual — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-8.html">Palit GeForce RTX 4060 Dual</a></h3>
+  <p class="short">8 ГБ GDDR6, DLSS 3, идеальна для 1080p</p>
+  <div class="row"><span class="price">30 900 ₽</span><button class="btn btn-small" data-add-to-build="8">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Gigabyte RTX 4070 Super Gaming OC — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-9.html">Gigabyte RTX 4070 Super Gaming OC</a></h3>
+  <p class="short">12 ГБ GDDR6X, запас для 1440p и 4K</p>
+  <div class="row"><span class="price">51 900 ₽</span><button class="btn btn-small" data-add-to-build="9">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Sapphire Pulse RX 7800 XT — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-10.html">Sapphire Pulse RX 7800 XT</a></h3>
+  <p class="short">16 ГБ GDDR6, отличная цена за кадр</p>
+  <div class="row"><span class="price">43 500 ₽</span><button class="btn btn-small" data-add-to-build="10">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Samsung 980 Pro 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-11.html">Samsung 980 Pro 1 ТБ</a></h3>
+  <p class="short">PCIe 4.0 NVMe, до 7000 МБ/с чтения</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="11">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="WD Black SN770 2 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-12.html">WD Black SN770 2 ТБ</a></h3>
+  <p class="short">PCIe 4.0 NVMe, до 5150 МБ/с, игровая серия</p>
+  <div class="row"><span class="price">12 900 ₽</span><button class="btn btn-small" data-add-to-build="12">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="be quiet! Pure Power 12M 750W — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-13.html">be quiet! Pure Power 12M 750W</a></h3>
+  <p class="short">80+ Gold, ATX 3.0, нативный 12VHPWR</p>
+  <div class="row"><span class="price">7 800 ₽</span><button class="btn btn-small" data-add-to-build="13">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="DeepCool PK650D 650W — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-14.html">DeepCool PK650D 650W</a></h3>
+  <p class="short">80+ Bronze, 650 Вт — для средних сборок</p>
+  <div class="row"><span class="price">4 600 ₽</span><button class="btn btn-small" data-add-to-build="14">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/deepcool-cc360-1.jpg" alt="DeepCool CC360 ARGB — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-15.html">DeepCool CC360 ARGB</a></h3>
+  <p class="short">mATX, 3 ARGB-вентилятора, сетчатая панель</p>
+  <div class="row"><span class="price">5 400 ₽</span><button class="btn btn-small" data-add-to-build="15">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="DeepCool AK400 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-16.html">DeepCool AK400</a></h3>
+  <p class="short">Башенный кулер, TDP 220 Вт, тихий 120 мм</p>
+  <div class="row"><span class="price">2 900 ₽</span><button class="btn btn-small" data-add-to-build="16">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="ID-Cooling SE-214-XT ARGB — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-17.html">ID-Cooling SE-214-XT ARGB</a></h3>
+  <p class="short">Бюджетный башенный кулер с ARGB-подсветкой</p>
+  <div class="row"><span class="price">2 100 ₽</span><button class="btn btn-small" data-add-to-build="17">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 5 5600 — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-18.html">AMD Ryzen 5 5600</a></h3>
+  <p class="short">6 ядер AM4, DDR4 — бюджетная игровая база</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="18">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="Intel Core i7-13700KF — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-19.html">Intel Core i7-13700KF</a></h3>
+  <p class="short">16 ядер (8P+8E) для работы и игр, LGA1700</p>
+  <div class="row"><span class="price">31 500 ₽</span><button class="btn btn-small" data-add-to-build="19">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="MSI B550-A PRO — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-20.html">MSI B550-A PRO</a></h3>
+  <p class="short">AM4, DDR4, PCIe 4.0 — для Ryzen 5000</p>
+  <div class="row"><span class="price">8 200 ₽</span><button class="btn btn-small" data-add-to-build="20">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="Gigabyte B760M DS3H DDR4 — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-21.html">Gigabyte B760M DS3H DDR4</a></h3>
+  <p class="short">LGA1700 + DDR4 — экономия на памяти</p>
+  <div class="row"><span class="price">6 900 ₽</span><button class="btn btn-small" data-add-to-build="21">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Corsair Vengeance LPX 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-22.html">Corsair Vengeance LPX 32 ГБ</a></h3>
+  <p class="short">2×16 ГБ DDR4-3200 CL16, низкий профиль</p>
+  <div class="row"><span class="price">6 100 ₽</span><button class="btn btn-small" data-add-to-build="22">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="G.Skill Trident Z5 RGB 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-23.html">G.Skill Trident Z5 RGB 32 ГБ</a></h3>
+  <p class="short">2×16 ГБ DDR5-7200 CL34, RGB-подсветка</p>
+  <div class="row"><span class="price">12 900 ₽</span><button class="btn btn-small" data-add-to-build="23">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="MSI GeForce RTX 3060 Ventus 2X 12G — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-24.html">MSI GeForce RTX 3060 Ventus 2X 12G</a></h3>
+  <p class="short">12 ГБ GDDR6 — проверенная классика 1080p</p>
+  <div class="row"><span class="price">23 900 ₽</span><button class="btn btn-small" data-add-to-build="24">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="ASUS Dual Radeon RX 6600 8G — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-25.html">ASUS Dual Radeon RX 6600 8G</a></h3>
+  <p class="short">8 ГБ GDDR6, TDP 132 Вт — для компактных сборок</p>
+  <div class="row"><span class="price">18 500 ₽</span><button class="btn btn-small" data-add-to-build="25">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Crucial P3 Plus 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-26.html">Crucial P3 Plus 1 ТБ</a></h3>
+  <p class="short">PCIe 4.0 NVMe, до 5000 МБ/с, доступная цена</p>
+  <div class="row"><span class="price">5 200 ₽</span><button class="btn btn-small" data-add-to-build="26">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Kingston NV2 500 ГБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-27.html">Kingston NV2 500 ГБ</a></h3>
+  <p class="short">PCIe 4.0 NVMe, 500 ГБ — под систему</p>
+  <div class="row"><span class="price">2 900 ₽</span><button class="btn btn-small" data-add-to-build="27">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="Corsair RM850e 850W — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-28.html">Corsair RM850e 850W</a></h3>
+  <p class="short">80+ Gold, ATX 3.0, 850 Вт — запас под любую карту</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="28">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/corsair-4000d-1.jpg" alt="Corsair 4000D Airflow — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-29.html">Corsair 4000D Airflow</a></h3>
+  <p class="short">ATX Mid Tower, сетчатый фронт, стекло</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="29">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/fractal-focus-g-1.jpg" alt="Fractal Design Focus G — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-30.html">Fractal Design Focus G</a></h3>
+  <p class="short">ATX, две Silent-вентилятора, окно из акрила</p>
+  <div class="row"><span class="price">6 400 ₽</span><button class="btn btn-small" data-add-to-build="30">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/firebase-x2-1.jpg" alt="1stPlayer Firebase X2 — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-31.html">1stPlayer Firebase X2</a></h3>
+  <p class="short">Бюджетный корпус с тремя ARGB-вентиляторами</p>
+  <div class="row"><span class="price">3 500 ₽</span><button class="btn btn-small" data-add-to-build="31">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/montech-air-903-1.jpg" alt="Montech Air 903 — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-32.html">Montech Air 903</a></h3>
+  <p class="short">Продуваемый Mid Tower, 4 вентилятора</p>
+  <div class="row"><span class="price">5 900 ₽</span><button class="btn btn-small" data-add-to-build="32">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="Thermalright Peerless Assassin 120 SE — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-33.html">Thermalright Peerless Assassin 120 SE</a></h3>
+  <p class="short">Двухбашенный, 6 трубок, TDP 245 Вт</p>
+  <div class="row"><span class="price">3 400 ₽</span><button class="btn btn-small" data-add-to-build="33">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 9 7950X — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-34.html">AMD Ryzen 9 7950X</a></h3>
+  <p class="short">16 ядер AM5 для работы и творчества</p>
+  <div class="row"><span class="price">79 500 ₽</span><button class="btn btn-small" data-add-to-build="34">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 9 7900X — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-35.html">AMD Ryzen 9 7900X</a></h3>
+  <p class="short">12 ядер Zen 4 — баланс для профи</p>
+  <div class="row"><span class="price">49 500 ₽</span><button class="btn btn-small" data-add-to-build="35">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 7 7700X — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-36.html">AMD Ryzen 7 7700X</a></h3>
+  <p class="short">8 ядер Zen 4 на высоких частотах</p>
+  <div class="row"><span class="price">26 500 ₽</span><button class="btn btn-small" data-add-to-build="36">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 5 7600X — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-37.html">AMD Ryzen 5 7600X</a></h3>
+  <p class="short">6 ядер с заводским разгоном до 5.3 ГГц</p>
+  <div class="row"><span class="price">19 800 ₽</span><button class="btn btn-small" data-add-to-build="37">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="AMD Ryzen 7 5700X — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-38.html">AMD Ryzen 7 5700X</a></h3>
+  <p class="short">8 ядер Zen 3 для платформы AM4</p>
+  <div class="row"><span class="price">12 900 ₽</span><button class="btn btn-small" data-add-to-build="38">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="Intel Core i5-13600KF — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-39.html">Intel Core i5-13600KF</a></h3>
+  <p class="short">14 ядер Raptor Lake для игр и работы</p>
+  <div class="row"><span class="price">24 500 ₽</span><button class="btn btn-small" data-add-to-build="39">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="Intel Core i5-12400F — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-40.html">Intel Core i5-12400F</a></h3>
+  <p class="short">Народный i5 на LGA1700</p>
+  <div class="row"><span class="price">10 800 ₽</span><button class="btn btn-small" data-add-to-build="40">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cpu.svg" alt="Intel Core i3-12100F — Процессор" loading="lazy"></div>
+  <span class="cat">Процессор</span>
+  <h3><a href="product-41.html">Intel Core i3-12100F</a></h3>
+  <p class="short">Бюджетный 4-ядерник для старта</p>
+  <div class="row"><span class="price">6 900 ₽</span><button class="btn btn-small" data-add-to-build="41">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="MSI MAG B650 Tomahawk WiFi — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-42.html">MSI MAG B650 Tomahawk WiFi</a></h3>
+  <p class="short">Надёжная ATX-плата AM5 с Wi-Fi</p>
+  <div class="row"><span class="price">18 900 ₽</span><button class="btn btn-small" data-add-to-build="42">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="ASUS ROG Strix B650E-F Gaming WiFi — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-43.html">ASUS ROG Strix B650E-F Gaming WiFi</a></h3>
+  <p class="short">Игровая плата с PCIe 5.0 для AM5</p>
+  <div class="row"><span class="price">24 500 ₽</span><button class="btn btn-small" data-add-to-build="43">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="ASRock B760 Pro RS/D4 — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-44.html">ASRock B760 Pro RS/D4</a></h3>
+  <p class="short">ATX-плата LGA1700 под DDR4</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="44">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="Gigabyte A520M S2H — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-45.html">Gigabyte A520M S2H</a></h3>
+  <p class="short">Базовая плата AM4 для Ryzen 5000</p>
+  <div class="row"><span class="price">4 300 ₽</span><button class="btn btn-small" data-add-to-build="45">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/motherboard.svg" alt="MSI MPG Z790 Edge WiFi — Материнская плата" loading="lazy"></div>
+  <span class="cat">Материнская плата</span>
+  <h3><a href="product-46.html">MSI MPG Z790 Edge WiFi</a></h3>
+  <p class="short">Чипсет Z790 для разгона Intel K</p>
+  <div class="row"><span class="price">27 900 ₽</span><button class="btn btn-small" data-add-to-build="46">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Kingston Fury Beast DDR5 16 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-47.html">Kingston Fury Beast DDR5 16 ГБ</a></h3>
+  <p class="short">Базовый комплект DDR5-5600</p>
+  <div class="row"><span class="price">5 200 ₽</span><button class="btn btn-small" data-add-to-build="47">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Kingston Fury Beast DDR5 64 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-48.html">Kingston Fury Beast DDR5 64 ГБ</a></h3>
+  <p class="short">64 ГБ DDR5 для монтажа и виртуалок</p>
+  <div class="row"><span class="price">17 200 ₽</span><button class="btn btn-small" data-add-to-build="48">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Crucial Pro DDR5 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-49.html">Crucial Pro DDR5 32 ГБ</a></h3>
+  <p class="short">Надёжная DDR5 по разумной цене</p>
+  <div class="row"><span class="price">8 600 ₽</span><button class="btn btn-small" data-add-to-build="49">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Corsair Vengeance RGB DDR5 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-50.html">Corsair Vengeance RGB DDR5 32 ГБ</a></h3>
+  <p class="short">DDR5-6000 CL30 с подсветкой</p>
+  <div class="row"><span class="price">11 500 ₽</span><button class="btn btn-small" data-add-to-build="50">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="ADATA XPG Lancer DDR5 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-51.html">ADATA XPG Lancer DDR5 32 ГБ</a></h3>
+  <p class="short">DDR5-6400 с алюминиевым радиатором</p>
+  <div class="row"><span class="price">10 500 ₽</span><button class="btn btn-small" data-add-to-build="51">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Patriot Viper Steel DDR4 16 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-52.html">Patriot Viper Steel DDR4 16 ГБ</a></h3>
+  <p class="short">Доступная DDR4-3200 CL16</p>
+  <div class="row"><span class="price">3 300 ₽</span><button class="btn btn-small" data-add-to-build="52">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Crucial Pro DDR4 16 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-53.html">Crucial Pro DDR4 16 ГБ</a></h3>
+  <p class="short">Надёжная DDR4 без разгона</p>
+  <div class="row"><span class="price">3 100 ₽</span><button class="btn btn-small" data-add-to-build="53">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Kingston Fury Renegade DDR4 16 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-54.html">Kingston Fury Renegade DDR4 16 ГБ</a></h3>
+  <p class="short">Топовая DDR4-3600 CL16</p>
+  <div class="row"><span class="price">4 200 ₽</span><button class="btn btn-small" data-add-to-build="54">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="TeamGroup T-Force Delta RGB DDR5 32 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-55.html">TeamGroup T-Force Delta RGB DDR5 32 ГБ</a></h3>
+  <p class="short">DDR5-6200 с RGB-полосой 120°</p>
+  <div class="row"><span class="price">10 900 ₽</span><button class="btn btn-small" data-add-to-build="55">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ram.svg" alt="Corsair Vengeance DDR5 16 ГБ — Оперативная память" loading="lazy"></div>
+  <span class="cat">Оперативная память</span>
+  <h3><a href="product-56.html">Corsair Vengeance DDR5 16 ГБ</a></h3>
+  <p class="short">Компактная DDR5-5200</p>
+  <div class="row"><span class="price">7 400 ₽</span><button class="btn btn-small" data-add-to-build="56">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Palit GeForce RTX 4090 GameRock — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-57.html">Palit GeForce RTX 4090 GameRock</a></h3>
+  <p class="short">Флагман 4K с 24 ГБ памяти</p>
+  <div class="row"><span class="price">159 900 ₽</span><button class="btn btn-small" data-add-to-build="57">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="MSI GeForce RTX 4080 Super Ventus 3X — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-58.html">MSI GeForce RTX 4080 Super Ventus 3X</a></h3>
+  <p class="short">4K-игры без компромиссов</p>
+  <div class="row"><span class="price">112 000 ₽</span><button class="btn btn-small" data-add-to-build="58">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="ASUS TUF RTX 4070 Ti Super Gaming — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-59.html">ASUS TUF RTX 4070 Ti Super Gaming</a></h3>
+  <p class="short">16 ГБ и 256 бит для 1440p/4K</p>
+  <div class="row"><span class="price">78 900 ₽</span><button class="btn btn-small" data-add-to-build="59">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="MSI GeForce RTX 4070 Ventus 2X — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-60.html">MSI GeForce RTX 4070 Ventus 2X</a></h3>
+  <p class="short">Двухвентиляторная RTX 4070</p>
+  <div class="row"><span class="price">46 900 ₽</span><button class="btn btn-small" data-add-to-build="60">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Gigabyte RTX 4060 Ti Gaming OC 16G — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-61.html">Gigabyte RTX 4060 Ti Gaming OC 16G</a></h3>
+  <p class="short">16 ГБ памяти для нейросетей и текстур</p>
+  <div class="row"><span class="price">38 900 ₽</span><button class="btn btn-small" data-add-to-build="61">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Palit GeForce RTX 4060 Ti Dual 8G — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-62.html">Palit GeForce RTX 4060 Ti Dual 8G</a></h3>
+  <p class="short">Классика 1080p/1440p</p>
+  <div class="row"><span class="price">33 900 ₽</span><button class="btn btn-small" data-add-to-build="62">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="ASRock Radeon RX 7900 XTX Taichi — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-63.html">ASRock Radeon RX 7900 XTX Taichi</a></h3>
+  <p class="short">Флагман AMD с 24 ГБ</p>
+  <div class="row"><span class="price">99 900 ₽</span><button class="btn btn-small" data-add-to-build="63">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Gigabyte RX 7700 XT Gaming OC — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-64.html">Gigabyte RX 7700 XT Gaming OC</a></h3>
+  <p class="short">1440p по честной цене</p>
+  <div class="row"><span class="price">39 900 ₽</span><button class="btn btn-small" data-add-to-build="64">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="MSI Radeon RX 7600 Mech 2X — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-65.html">MSI Radeon RX 7600 Mech 2X</a></h3>
+  <p class="short">Недорогая RDNA 3 для 1080p</p>
+  <div class="row"><span class="price">24 900 ₽</span><button class="btn btn-small" data-add-to-build="65">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/gpu.svg" alt="Intel Arc A750 Limited Edition — Видеокарта" loading="lazy"></div>
+  <span class="cat">Видеокарта</span>
+  <h3><a href="product-66.html">Intel Arc A750 Limited Edition</a></h3>
+  <p class="short">Доступная карта Intel с AV1</p>
+  <div class="row"><span class="price">19 900 ₽</span><button class="btn btn-small" data-add-to-build="66">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Samsung 990 Pro 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-67.html">Samsung 990 Pro 1 ТБ</a></h3>
+  <p class="short">Топ PCIe 4.0 от Samsung</p>
+  <div class="row"><span class="price">10 900 ₽</span><button class="btn btn-small" data-add-to-build="67">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Samsung 990 Pro 2 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-68.html">Samsung 990 Pro 2 ТБ</a></h3>
+  <p class="short">2 ТБ топовой скорости</p>
+  <div class="row"><span class="price">16 900 ₽</span><button class="btn btn-small" data-add-to-build="68">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="WD Black SN850X 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-69.html">WD Black SN850X 1 ТБ</a></h3>
+  <p class="short">Игровой флагман WD</p>
+  <div class="row"><span class="price">9 400 ₽</span><button class="btn btn-small" data-add-to-build="69">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Kingston KC3000 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-70.html">Kingston KC3000 1 ТБ</a></h3>
+  <p class="short">Проверенная скорость KC3000</p>
+  <div class="row"><span class="price">7 900 ₽</span><button class="btn btn-small" data-add-to-build="70">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Kingston Fury Renegade 2 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-71.html">Kingston Fury Renegade 2 ТБ</a></h3>
+  <p class="short">2 ТБ для большой библиотеки</p>
+  <div class="row"><span class="price">13 400 ₽</span><button class="btn btn-small" data-add-to-build="71">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Crucial T700 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-72.html">Crucial T700 1 ТБ</a></h3>
+  <p class="short">PCIe 5.0 — двойная скорость</p>
+  <div class="row"><span class="price">18 900 ₽</span><button class="btn btn-small" data-add-to-build="72">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Seagate FireCuda 530 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-73.html">Seagate FireCuda 530 1 ТБ</a></h3>
+  <p class="short">Игровая легенда FireCuda</p>
+  <div class="row"><span class="price">9 900 ₽</span><button class="btn btn-small" data-add-to-build="73">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Intel 670p 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-74.html">Intel 670p 1 ТБ</a></h3>
+  <p class="short">Доступный терабайт PCIe 3.0</p>
+  <div class="row"><span class="price">4 900 ₽</span><button class="btn btn-small" data-add-to-build="74">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Crucial P3 2 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-75.html">Crucial P3 2 ТБ</a></h3>
+  <p class="short">Много места за малые деньги</p>
+  <div class="row"><span class="price">7 600 ₽</span><button class="btn btn-small" data-add-to-build="75">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Samsung 870 EVO 1 ТБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-76.html">Samsung 870 EVO 1 ТБ</a></h3>
+  <p class="short">Классика SATA</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="76">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="Kingston A400 480 ГБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-77.html">Kingston A400 480 ГБ</a></h3>
+  <p class="short">Самый доступный апгрейд</p>
+  <div class="row"><span class="price">2 900 ₽</span><button class="btn btn-small" data-add-to-build="77">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/ssd.svg" alt="WD Green SN350 480 ГБ — Накопитель" loading="lazy"></div>
+  <span class="cat">Накопитель</span>
+  <h3><a href="product-78.html">WD Green SN350 480 ГБ</a></h3>
+  <p class="short">Бюджетный NVMe под систему</p>
+  <div class="row"><span class="price">2 600 ₽</span><button class="btn btn-small" data-add-to-build="78">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="SeaSonic Focus GX-750 — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-79.html">SeaSonic Focus GX-750</a></h3>
+  <p class="short">Легендарная надёжность SeaSonic</p>
+  <div class="row"><span class="price">9 800 ₽</span><button class="btn btn-small" data-add-to-build="79">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="Corsair RM750x — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-80.html">Corsair RM750x</a></h3>
+  <p class="short">Тихий RM750x с нулевой скоростью до 40%</p>
+  <div class="row"><span class="price">10 400 ₽</span><button class="btn btn-small" data-add-to-build="80">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="Chieftec Proton BDF-750C — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-81.html">Chieftec Proton BDF-750C</a></h3>
+  <p class="short">Доступные 750 Вт с полной модульностью</p>
+  <div class="row"><span class="price">5 600 ₽</span><button class="btn btn-small" data-add-to-build="81">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="be quiet! System Power 10 550W — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-82.html">be quiet! System Power 10 550W</a></h3>
+  <p class="short">Тихий 550 Вт для офиса</p>
+  <div class="row"><span class="price">3 900 ₽</span><button class="btn btn-small" data-add-to-build="82">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="Thermaltake Toughpower GF A3 850W — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-83.html">Thermaltake Toughpower GF A3 850W</a></h3>
+  <p class="short">ATX 3.0 с 12VHPWR</p>
+  <div class="row"><span class="price">11 200 ₽</span><button class="btn btn-small" data-add-to-build="83">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/psu.svg" alt="Cooler Master MWE 650 Bronze V2 — Блок питания" loading="lazy"></div>
+  <span class="cat">Блок питания</span>
+  <h3><a href="product-84.html">Cooler Master MWE 650 Bronze V2</a></h3>
+  <p class="short">Надёжная база для средней сборки</p>
+  <div class="row"><span class="price">4 700 ₽</span><button class="btn btn-small" data-add-to-build="84">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/nzxt-h5-flow-1.jpg" alt="NZXT H5 Flow — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-85.html">NZXT H5 Flow</a></h3>
+  <p class="short">Продуваемая классика NZXT</p>
+  <div class="row"><span class="price">9 800 ₽</span><button class="btn btn-small" data-add-to-build="85">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/fractal-north-1.jpg" alt="Fractal Design North — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-86.html">Fractal Design North</a></h3>
+  <p class="short">Корпус с деревянной решёткой</p>
+  <div class="row"><span class="price">13 900 ₽</span><button class="btn btn-small" data-add-to-build="86">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/lian-li-lancool-216-1.jpg" alt="Lian Li Lancool 216 — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-87.html">Lian Li Lancool 216</a></h3>
+  <p class="short">Гигантские 160-мм вентиляторы</p>
+  <div class="row"><span class="price">10 900 ₽</span><button class="btn btn-small" data-add-to-build="87">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/matrexx-40-1.jpg" alt="DeepCool Matrexx 40 3FS — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-88.html">DeepCool Matrexx 40 3FS</a></h3>
+  <p class="short">mATX, 3 ARGB-вентилятора, закалённое стекло</p>
+  <div class="row"><span class="price">3 800 ₽</span><button class="btn btn-small" data-add-to-build="88">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/zalman-s2-1.jpg" alt="Zalman S2 TG — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-89.html">Zalman S2 TG</a></h3>
+  <p class="short">Бюджетный корпус с закалённым стеклом</p>
+  <div class="row"><span class="price">3 400 ₽</span><button class="btn btn-small" data-add-to-build="89">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/aerocool-python-1.jpg" alt="AeroCool Python — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-90.html">AeroCool Python</a></h3>
+  <p class="short">Минимальная цена, полный набор</p>
+  <div class="row"><span class="price">3 200 ₽</span><button class="btn btn-small" data-add-to-build="90">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/versa-h18-1.jpg" alt="Thermaltake Versa H18 — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-91.html">Thermaltake Versa H18</a></h3>
+  <p class="short">Компактный mATX-корпус</p>
+  <div class="row"><span class="price">3 400 ₽</span><button class="btn btn-small" data-add-to-build="91">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cases/pure-base-500dx-1.jpg" alt="be quiet! Pure Base 500DX — Корпус" loading="lazy"></div>
+  <span class="cat">Корпус</span>
+  <h3><a href="product-92.html">be quiet! Pure Base 500DX</a></h3>
+  <p class="short">Тишина и продува из коробки</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="92">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="Noctua NH-D15 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-93.html">Noctua NH-D15</a></h3>
+  <p class="short">Легендарная двухбашенная тишина</p>
+  <div class="row"><span class="price">6 900 ₽</span><button class="btn btn-small" data-add-to-build="93">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="Noctua NH-U12S Redux — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-94.html">Noctua NH-U12S Redux</a></h3>
+  <p class="short">Доступная классика Noctua</p>
+  <div class="row"><span class="price">3 500 ₽</span><button class="btn btn-small" data-add-to-build="94">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="Cooler Master Hyper 212 Evo V2 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-95.html">Cooler Master Hyper 212 Evo V2</a></h3>
+  <p class="short">Народный Hyper 212</p>
+  <div class="row"><span class="price">2 400 ₽</span><button class="btn btn-small" data-add-to-build="95">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="DeepCool AG400 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-96.html">DeepCool AG400</a></h3>
+  <p class="short">Топ за свои деньги</p>
+  <div class="row"><span class="price">1 900 ₽</span><button class="btn btn-small" data-add-to-build="96">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="ID-Cooling FX280 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-97.html">ID-Cooling FX280</a></h3>
+  <p class="short">Жидкостное охлаждение 280 мм</p>
+  <div class="row"><span class="price">8 900 ₽</span><button class="btn btn-small" data-add-to-build="97">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="DeepCool LS520 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-98.html">DeepCool LS520</a></h3>
+  <p class="short">СЖО 240 мм с экраном на помпе</p>
+  <div class="row"><span class="price">9 900 ₽</span><button class="btn btn-small" data-add-to-build="98">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="Arctic Freezer 34 eSports — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-99.html">Arctic Freezer 34 eSports</a></h3>
+  <p class="short">Тихий охладитель со съёмным вентилятором</p>
+  <div class="row"><span class="price">2 600 ₽</span><button class="btn btn-small" data-add-to-build="99">В сборку</button></div>
+</article><article class="card">
+  <div class="thumb"><img src="img/cooler.svg" alt="be quiet! Dark Rock Pro 4 — Кулер" loading="lazy"></div>
+  <span class="cat">Кулер</span>
+  <h3><a href="product-100.html">be quiet! Dark Rock Pro 4</a></h3>
+  <p class="short">Флагман тишины be quiet!</p>
+  <div class="row"><span class="price">7 900 ₽</span><button class="btn btn-small" data-add-to-build="100">В сборку</button></div>
+</article>
+      </div>
+      <p class="empty-state" id="catalog-empty" hidden>Ничего не найдено. Попробуйте смягчить условия фильтра.</p>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 VlssssssPc. Учебный проект по дисциплине «Введение в интернет-технологии», вариант № 1.</p>
+      <p>Собери машину мечты — без переплат и случайных деталей</p>
+    </div>
+  </footer>
+  <script src="js/data.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/catalog.js" defer></script>
+</body>
+</html>
