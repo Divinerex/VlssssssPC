@@ -18,8 +18,14 @@ function formatPrice(value) {
   return Number(value).toLocaleString("ru-RU") + " ₽";
 }
 
+/* Все id в сборке плоским списком: {cpu: 1, ssd: [5, 6]} → [1, 5, 6].
+   Старые сборки могли хранить ssd одним числом — это тоже учитываем. */
+function buildIds(build) {
+  return Object.values(build).flatMap((v) => (Array.isArray(v) ? v : [v])).map(Number).filter(Boolean);
+}
+
 function renderCard(component) {
-  const inBuild = Object.values(getBuild()).map(Number).includes(component.id);
+  const inBuild = buildIds(getBuild()).includes(component.id);
   const article = document.createElement("article");
   article.className = "card";
   article.dataset.category = component.category;
@@ -40,7 +46,7 @@ function renderCard(component) {
 /* Подсветка всех кнопок «В сборку»: вызывать после любого изменения сборки
    и после динамического рендера карточек/страницы товара. */
 function syncBuildButtons() {
-  const ids = new Set(Object.values(getBuild()).map(Number));
+  const ids = new Set(buildIds(getBuild()));
   document.querySelectorAll("[data-add-to-build]").forEach((btn) => {
     const active = ids.has(Number(btn.dataset.addToBuild));
     btn.textContent = active ? "✓ В сборке" : "В сборку";
@@ -64,9 +70,8 @@ function setBuild(build) {
 }
 
 function buildTotal(components) {
-  const build = getBuild();
-  return Object.values(build).reduce((sum, id) => {
-    const c = components.find((x) => x.id === Number(id));
+  return buildIds(getBuild()).reduce((sum, id) => {
+    const c = components.find((x) => x.id === id);
     return sum + (c ? c.price : 0);
   }, 0);
 }
@@ -95,12 +100,20 @@ document.addEventListener("click", (event) => {
   const card = button.closest(".card");
   const category = button.dataset.category || (card ? card.dataset.category : null);
   if (!category) return;
-  const already = Object.values(build).map(Number).includes(id);
+  const already = buildIds(build).includes(id);
   if (already) {
-    /* повторный клик убирает позицию из сборки */
+    /* повторный клик убирает именно эту позицию (из массива SSD тоже) */
     for (const [k, v] of Object.entries(build)) {
-      if (Number(v) === id) delete build[k];
+      if (Array.isArray(v)) {
+        build[k] = v.map(Number).filter((x) => x !== id);
+        if (build[k].length === 0) delete build[k];
+      } else if (Number(v) === id) {
+        delete build[k];
+      }
     }
+  } else if (category === "ssd") {
+    /* накопителей в сборке может быть несколько */
+    build.ssd = [...(Array.isArray(build.ssd) ? build.ssd : []), id];
   } else {
     build[category] = id; // одна позиция на категорию
   }
@@ -109,16 +122,7 @@ document.addEventListener("click", (event) => {
   document.dispatchEvent(new CustomEvent("build:changed"));
 });
 
-/* Галерея товара: клик по миниатюре меняет главное фото */
-document.addEventListener("click", (event) => {
-  const thumb = event.target.closest(".photo-thumb");
-  if (!thumb) return;
-  const main = document.getElementById("product-photo");
-  if (!main) return;
-  main.src = thumb.src;
-  main.alt = thumb.alt;
-  document.querySelectorAll(".photo-thumb").forEach((t) => t.classList.toggle("active", t === thumb));
-});
+/* Галерея товара обрабатывается в js/product.js (стрелки, миниатюры, свайп) */
 
 /* Чип пользователя в шапке: вход/выход */
 async function renderUserChip() {
